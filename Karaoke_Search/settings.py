@@ -38,12 +38,7 @@ DEFAULT_EMAIL = env('DEFAULT_EMAIL')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = [
-    'localhost', 
-    '192.168.2.23',
-    '172.105.23.97',
-    'www.karaokekult.com'
-]
+ALLOWED_HOSTS = env('DJANGO_ALLOWED_HOSTS')
 
 
 # Application definition
